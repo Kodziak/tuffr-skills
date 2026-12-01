@@ -4,13 +4,13 @@ Fields of `create_planned_session` and `update_planned_session`. The tool schema
 
 ## Required to create
 
-- `date`: `YYYY-MM-DD` on the Warsaw wall clock.
+- `date`: `YYYY-MM-DD` in the athlete's own time zone (`get_athlete_summary` returns it).
 - `sport`: `run`, `ride`, `swim`, `weight` (gym), `row`, `walk`, `hike`, `fitness_race` (runs and stations, the HYROX format) or `brick` (bike then run).
 - `name`: up to 120 characters. HYROX may appear in a name; IRONMAN, 70.3 and Roxzone may not.
 
 ## Optional
 
-- `time`: `HH:mm` start on the Warsaw wall clock. Leave it out for an all-day session. On update, `all_day: true` removes the time.
+- `time`: `HH:mm` local start, no offset. A session keeps this clock time when the athlete travels to another zone. Leave it out for an all-day session. On update, `all_day: true` removes the time.
 - Content, exactly one of:
   - `description`: plain text, or Intervals.icu workout step syntax.
   - `routine`: the exact name of a stored gym routine from `list_routines`, for a `weight` session. `note` adds a short line to it.

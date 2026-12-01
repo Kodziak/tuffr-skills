@@ -15,7 +15,7 @@ Needs the `tuffr-mcp` skill and a connected Tuffr server.
 - **Methodology, not memory.** Before you plan or advise, read the matching topics with `get_methodology` (one to three per call; topic ids in [references/methodology-topics.md](references/methodology-topics.md)). Explain them in plain words. They never override pain reports or the safety rules.
 - **Pain beats numbers.** Local pain or a gait change overrides HRV, readiness and the plan. Unusual breathlessness, chest pain or fainting: stop and see a doctor.
 - **Small direct edits, big changes as proposals.** One session the athlete asks for changes directly. Several days or weeks go into `propose_training_block` for their review in the app.
-- **One change at a time.** Raise running volume or station density in a step, not both; keep one lighter week in every three or four.
+- **One change at a time.** Raise running volume or station density in a step, not both, and plan deliberately lighter weeks.
 
 ## Weekly loop
 
